@@ -1,0 +1,26 @@
+{
+  "name": "@rover/server",
+  "private": true,
+  "scripts": {
+    "dev": "bun src/index.ts",
+    "build": "bun build src/index.ts --outdir dist --target bun",
+    "start": "bun src/index.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "@privy-io/server-auth": "^1.32.5",
+    "@yo-protocol/core": "^0.0.3",
+    "@zerodev/ecdsa-validator": "^5.4.9",
+    "@zerodev/permissions": "^5.6.3",
+    "@zerodev/sdk": "^5.5.7",
+    "drizzle-orm": "^0.45.1",
+    "hono": "^4.12.3",
+    "permissionless": "^0.3.4",
+    "postgres": "^3.4.8",
+    "viem": "2.44.2",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.31.9"
+  }
+}

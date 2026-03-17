@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: rover-db
+    restart: unless-stopped
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: rover
+      POSTGRES_PASSWORD: rover
+      POSTGRES_DB: rover
+    volumes:
+      - rover_data:/var/lib/postgresql/data
+
+volumes:
+  rover_data:

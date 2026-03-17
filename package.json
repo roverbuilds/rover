@@ -1,0 +1,17 @@
+{
+  "name": "rover",
+  "devDependencies": {
+    "@types/bun": "^1.3.9",
+    "prettier": "^3.8.1"
+  },
+  "private": true,
+  "scripts": {
+    "dev": "bun --elide-lines=0 --filter '*' dev",
+    "dev:server": "bun --elide-lines=0 --filter '@rover/server' dev",
+    "dev:web": "bun --elide-lines=0 --filter '@rover/web' dev"
+  },
+  "workspaces": [
+    "server",
+    "web"
+  ]
+}
